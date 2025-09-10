@@ -6,6 +6,8 @@ stages:
 variables:
   PIP_EXTRA_INDEX_URL: https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab-01.mydomain.com/api/v4/projects/${PYPI_REPO_ID}/packages/pypi/simple
   PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  POETRY_HTTP_BASIC_MYGITLAB_PASSWORD: "$CI_JOB_TOKEN"
+  POETRY_HTTP_BASIC_MYGITLAB_USERNAME: "__token__"
 
 
 default:
