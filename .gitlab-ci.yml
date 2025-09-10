@@ -17,7 +17,7 @@ default:
 static:
   stage: static
   script:
-    - pip install tox
+    - pip install tox poetry
     - tox
   parallel:
     matrix:
