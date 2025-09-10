@@ -1,0 +1,11 @@
+--extra-index-url https://gitlab-01.mydomain.com/api/v4/projects/411/packages/pypi/simple
+
+annotated-types==0.7.0 ; python_version >= "3.12" and python_version < "4.0"
+anyio==4.10.0 ; python_version >= "3.12" and python_version < "4.0"
+idna==3.10 ; python_version >= "3.12" and python_version < "4.0"
+libloco==0.1.3 ; python_version >= "3.12" and python_version < "4.0"
+pydantic-core==2.33.2 ; python_version >= "3.12" and python_version < "4.0"
+pydantic==2.11.7 ; python_version >= "3.12" and python_version < "4.0"
+sniffio==1.3.1 ; python_version >= "3.12" and python_version < "4.0"
+typing-extensions==4.15.0 ; python_version >= "3.12" and python_version < "4.0"
+typing-inspection==0.4.1 ; python_version >= "3.12" and python_version < "4.0"

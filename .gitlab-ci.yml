@@ -1,0 +1,31 @@
+stages:
+  - static
+  - test
+
+
+variables:
+  PIP_EXTRA_INDEX_URL: https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab-01.mydomain.com/api/v4/projects/${PYPI_REPO_ID}/packages/pypi/simple
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+
+default:
+  image: gitlab-01.mydomain.com:443/mygroup/dependency_proxy/containers/python:3.12
+  tags:
+    - podman
+
+
+static:
+  stage: static
+  script:
+    - pip install tox
+    - tox
+  parallel:
+    matrix:
+      - TOXENV: [flake8, mypy]
+
+
+unittest:
+  stage: test
+  script:
+    - pip install tox
+    - tox
